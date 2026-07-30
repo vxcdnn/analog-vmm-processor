@@ -1,0 +1,12 @@
+# Core: everything except the precision-readout path needs only these.
+numpy>=1.26
+matplotlib>=3.8
+pyserial>=3.5
+jupyterlab>=4.0
+
+# Precision readout on the SMA taps (Keithley 2450 over VISA). Optional: without it
+# hw_core.instruments falls back to the Arduino ADC and the notebooks still run.
+# pyvisa-py is a pure-Python backend; a vendor VISA runtime works too and is usually
+# faster over USB.
+pyvisa>=1.14
+pyvisa-py>=0.7

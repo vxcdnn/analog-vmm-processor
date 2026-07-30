@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv*/
+venv*/
+env/
+.python-version
+
+# PlatformIO build output and IDE scaffolding
+firmware_mega/.pio/
+firmware_mega/.vscode/
+firmware_mega/logs/
+*.elf
+*.hex
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "analog-vmm-processor",
+			"path": "."
+		},
+		{
+			"name": "firmware_mega",
+			"path": "firmware_mega"
+		}
+	],
+	"settings": {}
+}
